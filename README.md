@@ -1,157 +1,116 @@
-<p align="center"><img src="docs/logo/tinodmx-256.png" width="160" alt="TinoDMX logo"></p>
+<p align="center"><img src="docs/logo/tinodmx-256.png" width="150" alt="TinoDMX logo"></p>
 
-# TinoDMX
+<h1 align="center">TinoDMX</h1>
 
-[![Build APK](https://github.com/Der-Tino/TinoDMX/actions/workflows/build.yml/badge.svg)](https://github.com/Der-Tino/TinoDMX/actions/workflows/build.yml)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+<p align="center"><b>A live light show controller and DMX test tool for Android – over Art-Net.</b><br>
+Big scene pads, effects in time with the music, your own fader desk – on the phone or tablet you already have.</p>
 
-**A live light show controller and DMX test tool for Android – over Art-Net.**
+<p align="center">
+<a href="https://github.com/Der-Tino/TinoDMX/releases/latest"><img src="https://img.shields.io/github/v/release/Der-Tino/TinoDMX?label=download&color=f0b53a" alt="Latest release"></a>
+<a href="https://github.com/Der-Tino/TinoDMX/actions/workflows/build.yml"><img src="https://github.com/Der-Tino/TinoDMX/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+<img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84" alt="Android 8.0+">
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPL-3.0"></a>
+</p>
 
-Patch your fixtures from a library of 1781 devices, then play the show from big scene pads – colour, dimmer and movement effects in time with the music, plus blackout, smoke, strobe and blinder keys. Inspired by the Wolfmix: quick to learn, nothing technical in the way.
+<p align="center"><img src="docs/screenshots/show.png" width="820" alt="The Show page: scene pads for every song part, show keys, fixtures, colour palette and effects"></p>
 
-Patches and fixtures are the same files as in the [DMX Bridge plugin](https://github.com/Der-Tino/MIDI-ArtNet-Bridge-Plugin) for Reaper, and QLC+ projects can be imported. The test tools are all there too: faders, Art-Net monitor and the Tinotronix scope.
+Patch your fixtures from a library of **1781 devices**, then play the show from big pads – colour, dimmer and movement effects follow the tempo, BLACKOUT / SMOKE / STROBE / BLINDER are one finger away. Built after the Wolfmix idea: quick to learn, nothing technical in the way. Keys and pads look and light up like a hardware controller, so on a dark stage you see at a glance what is on.
 
-No ads, no tracking, no account.
+No ads, no tracking, no account. Free and open source.
 
----
+## What's in it
 
-## Features
+### Show – play the light
+- **Scene pads** for every song part out of the box: Intro, Verse, Chorus, Breakdown, Bridge, Solo, Drop, Outro and a dim *Changeover* light. The playing scene lights up and glows.
+- **LIVE / EDIT** – in EDIT the output keeps running untouched while you change scenes blind; **+** on an empty pad makes a new one, *→ Send live* puts your edit out.
+- **⏺** stores whatever is running onto a pad.
+- **Show keys** – BLACKOUT, SMOKE, STROBE, BLINDER and **TAP** tempo.
+- **Fixtures and groups** – tap to choose, long-press for *only this one*.
+- **Colour, Dimmer, Move, Beam** pages with 24 effects (rainbow, chase, wave, pulse, circle, figure 8 …), speed in beats, size and fan; gobo, prism, zoom and more straight from the fixture definitions.
+- **Stage view** – every lamp glows in the colour it outputs; tap lamps to choose them, drag them to where they hang, make a group of them.
+- **Help built in** – the **?** key explains the page, a long press explains any effect.
 
-**Show tab – play the light**
-- **Scene pads** – 4×4 on phones, 5×5 / 6×6 on tablets (selectable); *● Capture as scene* and tap a pad to store the current look, tap to recall it (with a fade time), *✎* to rename or delete
-- **Show keys** – BLACKOUT, SMOKE (fog channels while held), STROBE, BLINDER, **TAP** tempo (hold to type the BPM)
-- **Fixture groups** – every patch line and every group from the patch; pick several, *All* by default
-- **Colour page** – 16 colours incl. warm white and UV, plus 8 colour effects (rainbow, chase, alternate, fade, random, wave, split, flash) with colours A/B
-- **Dimmer page** – intensity plus 8 beam effects (chase, wave, pulse, sparkle, bounce, odd/even, ramp, beat strobe)
-- **Move page** – X/Y pad for pan/tilt plus 8 movement effects (circle, figure 8, pan sweep, tilt nod, square, ellipse, random, fan)
-- **Beam page** – gobo, prism, zoom, focus, iris, frost … with the slots from the fixture definitions
-- **Stage view** – every fixture glows in the colour it outputs right now (strobe included); tap fixtures to select them, *Arrange* to drag them to where they hang
-- **Effects follow the tempo** – speed in beats (¼ … 32), size and fan (spread across the fixtures)
-- **Master** dimmer, strobe rate, scene fade time; choose which fixtures take part in blinder and strobe
-- Fixtures with a strobe channel strobe by themselves, colour wheels pick the nearest colour, RGBW fixtures use their white LED for white
-- Several universes at once, all at the steady output rate
+### Patch – what hangs where
+- **1781 QLC+ fixtures** (searchable), generic templates and your own fixtures; modes, number of devices, universe and address (the next free one is suggested).
+- **Groups** – create them and tick their members right in the patch.
+- **Outputs per universe** – own Art-Net IP or off.
+- **Import** `.dmxpatch` / `.fixture` from the [Tino MIDI2DMX plugin](https://github.com/Der-Tino/MIDI_2_DMX) for Reaper, its whole folder as `.zip`, QLC+ projects (`.qxw`) and fixtures (`.qxf`).
 
-**Always clear what is sending**
-- One **Send** switch in the tab bar, the same on every page; next to it the app shows who is on the wire (“● Show · Fader”) and the packet rate
-- Fader **Test** mode (sends only while the Fader tab is open) or **Hold** (keeps sending everywhere)
+### Fader – your own desk
+- **Short vertical faders** with desk caps and a **FLASH** key under each one.
+- Build the desk yourself: **+ Fixture** (from the patch, or any library fixture at a start address) or **+ Channels**; every group gets a bar with its name, every fader its function in colour.
+- **Off / Test / Hold** – nothing goes out by accident; Test ends when you leave the page.
+- Colour lamps, presets, *Clear faders* with undo.
 
-**Share & back up**
-- Everything – patches, own fixtures, scenes, lamps, presets – as one ZIP: share it via WhatsApp, mail, Drive … or save it to Downloads; importing it restores everything
-- The ZIP is laid out like the DMX Bridge plugin's folder, so patches and fixtures can go straight into it
+### Monitor and Tinotronix – see what's on the wire
+- **Monitor** – all 512 channels as readable tiles (8 to 32 per row), every Art-Net device on the network in one table: what it sends, what it puts out.
+- **Tinotronix** – a phosphor DMX scope after the Tektronix 475, with MEMORY, TRACE and zoom. Runs full screen.
+- Show either, both or neither as a tab (settings).
 
-**Patch tab – what hangs where**
-- **Fixture library** with 1781 QLC+ fixtures (searchable), the generic templates and your own fixtures
-- Modes, number of identical devices, universe and start address (the next free one is suggested)
-- **Import** via *Import …*, Android's *Share* or *Open with*: `.dmxpatch` and `.fixture` from the DMX Bridge plugin, the **whole plugin folder as `.zip`**, QLC+ projects (`.qxw`) and QLC+ fixtures (`.qxf`)
-- Several named patches; each patch keeps its own scenes
-- **Outputs per universe** – its own Art-Net IP or off (no entry: the target from the settings); taken over from the plugin's `config.txt` when importing the folder
-
-**Fader tab – send DMX**
-- **Any universe** – full 15-bit Art-Net port address (0–32767)
-- **Any channels** – as many faders as you like, channels 1–512, values 0–255
-- **Zero network setup** – broadcasts to 255.255.255.255 on your current Wi-Fi (reaches every device on it, any IP range), or to the subnet / a fixed node IP
-- **Steady output like a desk** – full 512-channel frames at 44 Hz (adjustable); a check mode sends only on change plus keep-alive, to go easy on the network
-- **Works offline** – Wi-Fi without internet (stage routers, node hotspots) works even with mobile data switched on
-- **Hotspot mode** – works when your phone itself is the hotspot
-- **Stops by itself** – sending stops when the app leaves the foreground (can be switched off in the settings)
-- **Blackout button**, remembers your channels, values and settings
-
-**Monitor tab – see what's on the network**
-- **Live grid of all 512 channels** on one screen – 8, 16 or 32 columns (auto by width), level bars, changed values light up, greyed out when the signal is gone
-- **Universe stepper and slider** to flick through universes quickly
-- **DEC / HEX / %** display
-- **Active universes** – every universe currently on the network, tap to view it
-- **Senders** – who is sending which universe, with packets per second. Spots a second controller fighting over your universe instantly
-- **Node discovery** – *Find nodes* sends an ArtPoll and lists every Art-Net device that answers (IP, name, firmware)
-- Shows this phone's own packets too, so you see your own faders (can be hidden in the settings)
-
-**Fader tab – lamps and presets**
-- **Lamps** – group a fixture's channels with a layout string (`D` dimmer, `R G B W`, `A` amber, `U` UV, `S` strobe (driven by the STROBE button), `F` full, `0` off – e.g. `DRGBWS00`) and set its colour with one tap
-- **Quick colours** (red, amber, blue, warm white …) plus R/G/B/W/A/UV sliders, applied live
-- **All colour** – one colour for every ticked lamp at once
-- **Presets** – save the current channels and lamps under a name and recall them with one tap
-
-**Tinotronix tab – phosphor scope**
-- A DMX scope after the Tektronix 475, ported from the MIDI ArtNet Bridge plugin: aluminium frame, CRT with graticule, knurled knobs
-- **DISPLAY**: values as DEC, % or HEX – or **TRACE**: all channels as one beam curve with afterglow
-- **MEMORY** marks every channel that has been above 0 since **CLEAR**
-- **INTENSITY**, **FOCUS**, **SCALE ILLUM**, **CH/DIV** zoom (512 … 16 channels), **POSITION**, **SOURCE** (every universe on the network), **CHANNEL** with CH / VALUE readout, **POWER**
-- Shows the sender you tap in the Monitor's sender list; runs full screen in landscape, EXIT or the back gesture lead out
-- The monitor keeps running in the background by default, so MEMORY keeps collecting (can be switched off in the settings)
-
-**General:** dark theme for dark stages, English and German (Tinotronix is labelled in English)
+### Save and share
+- **💾 Save show** as a **TinoDMX file** (`.tinodmx` – everything: patch, scenes with effects, stage, faders, settings) or as a **QLC+ project** (`.qxw`).
+- Share everything via WhatsApp, mail or Drive, back it up to Downloads; opening the file restores it.
+- One **Send** switch for the whole app, and a line under the tabs that always says who is sending where.
 
 ## Install
 
-Download the latest APK from the [Releases](https://github.com/Der-Tino/TinoDMX/releases) page and open it on your phone. Android will ask you to allow installing apps from this source once.
-
-### Android versions
+1. Download `TinoDMX-vX.Y.Z.apk` from the [latest release](https://github.com/Der-Tino/TinoDMX/releases/latest) and open it on your phone or tablet.
+2. Allow installing from this source once when Android asks.
+3. Updates install over the old version – your patches and scenes stay.
 
 | Android | |
 | --- | --- |
-| 10 and newer | **Recommended.** Everything works, incl. Wi-Fi low-latency mode for steady Art-Net receiving. |
-| 9 | Works fully. Wi-Fi uses the older high-performance mode, so the monitor can be a little less steady on some phones. |
-| 8.0 / 8.1 | Works. Without the glow around the playing scene and without notch handling in fullscreen; Wi-Fi as on Android 9. |
-| 7 and older | Not supported, the app won't install. |
+| **10 and newer** | **Recommended.** Everything incl. Wi-Fi low-latency mode for steady Art-Net receiving. |
+| 9 | Works fully; Wi-Fi uses the older high-performance mode. |
+| 8.0 / 8.1 | Works, without the glow around the playing scene and without notch handling in full screen. |
+| 7 and older | Not supported. |
 
-Tested so far in BlueStacks (Android emulator); reports from real devices are welcome.
+Tested so far in BlueStacks and on an Android tablet – reports from other devices are very welcome in [Compatibility](https://github.com/Der-Tino/TinoDMX/discussions/categories/compatibility).
 
 ## Quick start
 
-1. Connect your phone to the same Wi-Fi as your Art-Net node.
-2. Enter the **universe** your node listens to.
-3. Set the **channel number** in the first row, add more rows with **+ Channel**.
-4. Switch **Send** on and move the faders.
+1. Put the phone on the same Wi-Fi as your Art-Net node.
+2. **Patch** → *+ Fixture*: pick your lights, universe and start address.
+3. **Show** → choose fixtures, tap a colour or an effect; tap **⏺** and a pad to keep it.
+4. Switch **Send** on (top right). The line under the tabs shows where it goes, e.g. `● Sending: Show (U0) → 255.255.255.255 · 44/s`.
 
-The line under the IP field shows where the app is sending to, e.g. `255.255.255.255 via wlan0 – 44 packets/s`. Leave the IP field empty for broadcast, or enter a node's IP to send to it directly.
+Broadcast to 255.255.255.255 works out of the box on any Wi-Fi; enter a node's IP in the settings to send to it directly.
 
 ## Troubleshooting
 
 | Problem | Check |
 |---|---|
-| Nothing lights up | **Universe numbering:** Art-Net counts from 0. Some software (e.g. QLC+) shows Art-Net universe 0 as "Universe 1". Try one lower or higher. |
-| Nothing lights up | Is the fixture's DMX start address what you think it is? Channel 1 in the app = DMX address 1. |
-| Values flicker or jump back | Another controller is sending the same universe at the same time. Check the *Senders* list in the Monitor tab and stop it while testing. |
-| "No Wi-Fi / local network found" | Your phone isn't connected to a Wi-Fi. Mobile data alone won't work. |
-| Wi-Fi keeps disconnecting | Android may drop Wi-Fi without internet. When asked "Stay connected?", choose *Yes / always*. |
-| Broadcast doesn't arrive | Some networks block broadcasts. Enter the node's IP address instead. |
+| Nothing lights up | **Universe numbering:** Art-Net counts from 0, some software (e.g. QLC+) calls universe 0 “Universe 1”. Try one lower or higher. |
+| Nothing lights up | Is the fixture's start address in the patch the one set on the device? |
+| Values flicker or jump back | Another controller sends the same universe. The Monitor's device table shows who. |
+| “No Wi-Fi / local network found” | Mobile data alone won't do – connect to the stage Wi-Fi. |
+| Wi-Fi keeps disconnecting | Android may drop Wi-Fi without internet; answer *Stay connected* with *Yes / always*. |
+| Broadcast doesn't arrive | Some networks block broadcasts – enter the node's IP in the settings. |
 
-## How it works
+## Community
 
-While *Send* is on, the app sends a full ArtDmx packet (512 channels) via UDP port 6454 at the max rate (default 44 Hz). In check mode (settings) it only sends when a value changes and repeats it at the keep-alive interval. If the same channel appears in several rows, the highest value wins. The socket is bound to your Wi-Fi network explicitly, so packets never try to leave via mobile data.
+- 💡 **Ideas and wishes:** [Feature Requests](https://github.com/Der-Tino/TinoDMX/discussions/categories/feature-requests)
+- 📱 **Which phones, tablets and nodes work:** [Compatibility](https://github.com/Der-Tino/TinoDMX/discussions/categories/compatibility)
+- 🐞 **Something broken:** [open an issue](https://github.com/Der-Tino/TinoDMX/issues)
 
-Plain Android framework and Kotlin only. No third-party libraries, no Google services, no internet access beyond your local network.
+## Build and contribute
 
-## Build
-
-Every push is built by GitHub Actions; the APK is available under *Actions → latest run → Artifacts*.
-
-**Releasing:** bump `versionCode` and `versionName` in `app/build.gradle.kts`, add `fastlane/metadata/android/en-US/changelogs/<versionCode>.txt` and push to `main`. The workflow creates the release `v<versionName>` with the APK attached by itself.
-
-Local build (JDK 17 and Android SDK required):
+Plain Android framework and Kotlin – no third-party libraries, no Google services, no internet access beyond your local network.
 
 ```
-./gradlew assembleDebug
+./gradlew assembleDebug testDebugUnitTest
 ```
 
-## Contributing
-
-Bug reports and pull requests are welcome. Please keep it simple: this app is meant to stay a quick test tool, not a lighting console.
+Changes go in through pull requests; every pull request is built and tested by GitHub Actions. A release is made when `versionName` in `app/build.gradle.kts` changes on `main` – the notes come from `fastlane/metadata/android/en-US/changelogs/<versionCode>.txt`.
 
 ## Support
 
-TinoDMX is free and stays free. If it helps you, you can support it via [Ko-fi](https://ko-fi.com/dertino) or [GitHub Sponsors](https://github.com/sponsors/Der-Tino).
+TinoDMX is free and stays free. If it helps your shows, you can support it via [Ko-fi](https://ko-fi.com/dertino) or [GitHub Sponsors](https://github.com/sponsors/Der-Tino).
 
-## Credits
+## Credits and license
 
 - Fixture library: [QLC+ fixture definitions](https://github.com/mcallegari/qlcplus) (Apache License 2.0, see `app/src/main/assets/library/QLCPLUS-LICENSE.txt`)
+- Tinotronix uses **Share Tech Mono** by Carrois Type Design, SIL Open Font License 1.1 (`app/src/main/assets/fonts/ShareTechMono-OFL.txt`)
+- TinoDMX: [GPL-3.0-or-later](LICENSE)
 
-The Tinotronix scope uses **Share Tech Mono** by Carrois Type Design (Ralph du Carrois), licensed under the SIL Open Font License 1.1 (`app/src/main/assets/fonts/ShareTechMono-OFL.txt`).
-
-## License
-
-[GPL-3.0-or-later](LICENSE). Free to use, modify and share. Derivatives must stay open source under the same license.
-
----
-
-Art-Net™ Designed by and Copyright Artistic Licence Holdings Ltd.
+<sub>Art-Net™ Designed by and Copyright Artistic Licence Holdings Ltd.</sub>
