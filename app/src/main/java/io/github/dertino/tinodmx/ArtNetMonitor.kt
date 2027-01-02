@@ -44,7 +44,7 @@ class ArtNetMonitor {
     /** Universe shown in the channel grid. */
     @Volatile var watchedUniverse: Int = 0
 
-    /** Our own IPv4 address, to tag (or hide) the packets Beamcheck itself sends. */
+    /** Our own IPv4 address, to tag (or hide) the packets TinoDMX itself sends. */
     @Volatile var ownAddress: InetAddress? = null
 
     /** If false, packets from [ownAddress] are not shown in the grid or source list. */

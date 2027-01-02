@@ -721,7 +721,7 @@ class MainActivity : Activity() {
     private fun acquireMulticastLock() {
         if (multicastLock?.isHeld == true) return
         val wifi = applicationContext.getSystemService(Context.WIFI_SERVICE) as? WifiManager ?: return
-        multicastLock = wifi.createMulticastLock("beamcheck-monitor").apply {
+        multicastLock = wifi.createMulticastLock("tinodmx-monitor").apply {
             setReferenceCounted(false)
             acquire()
         }
