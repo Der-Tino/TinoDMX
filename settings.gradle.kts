@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BeamcheckDMX"
+rootProject.name = "TinoDMX"
 include(":app")
