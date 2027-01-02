@@ -275,7 +275,7 @@
                     android:fillViewport="true"
                     android:scrollbars="horizontal">
 
-                    <io.github.dertino.beamcheck.FaderBankView
+                    <io.github.dertino.tinodmx.FaderBankView
                         android:id="@+id/faderBank"
                         android:layout_width="wrap_content"
                         android:layout_height="match_parent" />
@@ -521,7 +521,7 @@
             android:layout_weight="1"
             android:fillViewport="true">
 
-            <io.github.dertino.beamcheck.DmxGridView
+            <io.github.dertino.tinodmx.DmxGridView
                 android:id="@+id/dmxGrid"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content" />
@@ -560,7 +560,7 @@
         android:background="#121212"
         android:visibility="gone">
 
-        <io.github.dertino.beamcheck.TinotronixScopeView
+        <io.github.dertino.tinodmx.TinotronixScopeView
             android:id="@+id/scopeView"
             android:layout_width="match_parent"
             android:layout_height="match_parent" />

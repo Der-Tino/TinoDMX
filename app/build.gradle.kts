@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "io.github.dertino.beamcheck"
+    namespace = "io.github.dertino.tinodmx"
     compileSdk = 35
 
     defaultConfig {
